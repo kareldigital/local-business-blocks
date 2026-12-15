@@ -98,6 +98,16 @@ describe( 'blocks', () => {
 		expect( html.match( /__description/g ) ).toHaveLength( 1 );
 	} );
 
+	it( 'saves nothing for an empty price item', () => {
+		const html = blocks.serialize( [
+			blocks.createBlock( 'kareldigital/price-list', {}, [
+				blocks.createBlock( 'kareldigital/price-item' ),
+			] ),
+		] );
+		expect( html ).not.toMatch( /<li/ );
+		expect( blocks.parse( html )[ 0 ].innerBlocks[ 0 ].isValid ).toBe( true );
+	} );
+
 	it( 'saves the dynamic blocks as comments only', () => {
 		const html = blocks.serialize( [
 			blocks.createBlock( 'kareldigital/opening-hours' ),

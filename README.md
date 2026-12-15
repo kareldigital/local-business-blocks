@@ -11,6 +11,10 @@ WordPress blocks for the websites of shops, clinics, cafés and academies: the t
 
 ![The four blocks on a page: opening hours with "Open now · until 14:00", a price list, a WhatsApp button and a map waiting for a click](docs/screenshot.png)
 
+In the editor, the hours are set in the sidebar, and the block shows the same table and status line as the site:
+
+![The block editor with the Opening hours block selected: the table in the page, and in the sidebar each day's opening and closing times with buttons to add or remove hours](docs/editor.png)
+
 **Try it without installing anything:** [open it in WordPress Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/kareldigital/local-business-blocks/main/playground/blueprint.json). It's a full WordPress running in your browser, with the plugin and a sample page.
 
 Requires WordPress 6.8 or later and PHP 7.4 or later.
@@ -44,7 +48,7 @@ OpenStreetMap's embed needs coordinates. In the editor, "Find from the address" 
 ### Other details
 
 - Times follow the site's time format and the rows follow "Week starts on" (Settings → General). Day names come from WordPress's own translations.
-- All text goes through WordPress's i18n functions (text domain `local-business-blocks`). The front-end script gets its sentences already translated from PHP, so it doesn't need to load `wp-i18n`.
+- Translated into Spanish (`languages/`), in the editor and on the site. All text goes through WordPress's i18n functions (text domain `local-business-blocks`). The front-end script gets its sentences already translated from PHP, so it doesn't need to load `wp-i18n`.
 - The blocks support colours, spacing and font size where it makes sense. The WhatsApp button takes the theme's button style, or a "WhatsApp green" style with dark text (white text on that green is under 2:1 contrast).
 - Accessibility: the hours are a real table with row headers and a caption for screen readers, the open/closed dot is never the only sign, and focus moves into the map once it loads.
 
@@ -59,6 +63,8 @@ npm run lint:js
 npm run lint:css
 npm run plugin-zip   # a ZIP with only what WordPress needs
 ```
+
+Translations need [WP-CLI](https://wp-cli.org/) as `wp`. After changing any text, run `npm run build` and `npm run i18n:pot` (updates the template and the .po files), translate the new strings in the .po (Poedit or a text editor), then run `npm run i18n:compile`. It writes the .mo and .l10n.php files for PHP and one JSON file per editor script.
 
 The tests use Vitest:
 
@@ -78,6 +84,7 @@ src/
   price-list/      block.json, index.js (edit + save with InnerBlocks)
   price-item/      block.json, index.js (edit + save with RichText)
 build/             what WordPress loads (committed, so the ZIP installs as it is)
+languages/         .pot template, Spanish .po and the compiled files
 test/              Vitest tests and the sample content
 playground/        blueprint and sample page for the Playground link
 ```

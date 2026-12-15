@@ -1,0 +1,457 @@
+# Copyright (C) 2026 Karel Dammert
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Spanish (Spain)\n"
+"Last-Translator: Karel Dammert <karel@kareldigital.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-15T14:54:53+00:00\n"
+"POT-Creation-Date: 2026-12-15T14:53:54+00:00\n"
+"Project-Id-Version: Local Business Blocks 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/kareldigital/local-business-blocks/issues\n"
+"X-Domain: local-business-blocks\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: local-business-blocks.php:3
+msgid "Local Business Blocks"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: local-business-blocks.php:4
+msgid "https://github.com/kareldigital/local-business-blocks"
+msgstr ""
+
+#. Description of the plugin
+#: local-business-blocks.php:5
+msgid "Blocks for shops, clinics, cafés and academies: opening hours with an \"open now\" label, a map that loads only on click, a WhatsApp button and a price list."
+msgstr "Bloques para tiendas, clínicas, cafeterías y academias: horario con aviso de \"abierto ahora\", un mapa que solo se carga al hacer clic, un botón de WhatsApp y una lista de precios."
+
+#. Author of the plugin
+#: local-business-blocks.php:9
+msgid "Karel Dammert"
+msgstr ""
+
+#. Author URI of the plugin
+#: local-business-blocks.php:10
+msgid "https://kareldigital.com"
+msgstr ""
+
+#. translators: %s: the address shown on the map.
+#: build/consent-map/render.php:68
+#: build/consent-map/index.js:2
+#, js-format,php-format
+msgid "Map: %s"
+msgstr "Mapa: %s"
+
+#: build/consent-map/render.php:69
+msgid "Map"
+msgstr "Mapa"
+
+#: build/consent-map/render.php:76
+#: build/consent-map/index.js:2
+msgid "Show map"
+msgstr "Ver mapa"
+
+#: build/consent-map/render.php:81
+#: build/consent-map/index.js:2
+msgid "The map loads from OpenStreetMap only when you press the button."
+msgstr "El mapa se carga desde OpenStreetMap solo cuando presionas el botón."
+
+#: build/consent-map/render.php:82
+#: build/consent-map/index.js:2
+msgid "The map loads from Google Maps only when you press the button. Google may then set cookies."
+msgstr "El mapa se carga desde Google Maps solo cuando presionas el botón. Después, Google puede instalar cookies."
+
+#: build/consent-map/render.php:93
+#: build/consent-map/index.js:2
+msgid "Get directions"
+msgstr "Cómo llegar"
+
+#: build/consent-map/render.php:95
+#: build/consent-map/index.js:2
+msgid "See on the map"
+msgstr "Ver en el mapa"
+
+#. translators: %s: closing time, e.g. 20:00.
+#: build/opening-hours/render.php:65
+#: build/opening-hours/index.js:2
+#, js-format,php-format
+msgid "Open now · until %s"
+msgstr "Abierto ahora · hasta las %s"
+
+#. translators: %s: opening time, e.g. 17:00.
+#: build/opening-hours/render.php:67
+#: build/opening-hours/index.js:3
+#, js-format,php-format
+msgid "Closed now · opens today at %s"
+msgstr "Cerrado ahora · abre hoy a las %s"
+
+#. translators: %s: opening time, e.g. 09:00.
+#: build/opening-hours/render.php:69
+#: build/opening-hours/index.js:4
+#, js-format,php-format
+msgid "Closed now · opens tomorrow at %s"
+msgstr "Cerrado ahora · abre mañana a las %s"
+
+#. translators: 1: day of the week, e.g. Monday. 2: opening time, e.g. 09:00.
+#: build/opening-hours/render.php:71
+#: build/opening-hours/index.js:5
+#, js-format,php-format
+msgid "Closed now · opens %1$s at %2$s"
+msgstr "Cerrado ahora · abre el %1$s a las %2$s"
+
+#: build/opening-hours/render.php:72
+#: build/opening-hours/render.php:99
+#: build/opening-hours/index.js:5
+#: build/opening-hours/index.js:7
+msgid "Closed"
+msgstr "Cerrado"
+
+#: build/opening-hours/render.php:84
+msgid "Opening hours"
+msgstr "Horario"
+
+#: build/opening-hours/render.php:97
+#: build/opening-hours/index.js:7
+msgid "Today"
+msgstr "Hoy"
+
+#: build/whatsapp-button/render.php:25
+#: build/whatsapp-button/index.js:1
+msgid "Chat on WhatsApp"
+msgstr "Escríbenos por WhatsApp"
+
+#: local-business-blocks.php:53
+msgid "Local business"
+msgstr "Negocio local"
+
+#: build/consent-map/index.js:1
+msgid "Place"
+msgstr "Lugar"
+
+#: build/consent-map/index.js:1
+msgid "Address"
+msgstr "Dirección"
+
+#: build/consent-map/index.js:1
+msgid "Shown under the map. Line breaks are kept."
+msgstr "Se muestra debajo del mapa. Se respetan los saltos de línea."
+
+#: build/consent-map/index.js:1
+msgid "Map service"
+msgstr "Servicio de mapas"
+
+#: build/consent-map/index.js:1
+msgid "OpenStreetMap needs the coordinates: find them from the address, or copy them from any map."
+msgstr "OpenStreetMap necesita las coordenadas: búscalas a partir de la dirección o cópialas de cualquier mapa."
+
+#: build/consent-map/index.js:1
+msgid "Google Maps finds the place from the address. It may set cookies once the visitor loads the map."
+msgstr "Google Maps encuentra el lugar a partir de la dirección. Puede instalar cookies cuando el visitante carga el mapa."
+
+#: build/consent-map/index.js:1
+msgid "Latitude"
+msgstr "Latitud"
+
+#: build/consent-map/index.js:1
+msgid "Longitude"
+msgstr "Longitud"
+
+#: build/consent-map/index.js:1
+msgid "That address wasn’t found. Try it without the floor or door, or type the coordinates."
+msgstr "No se encontró esa dirección. Prueba sin el piso ni la puerta, o escribe las coordenadas."
+
+#: build/consent-map/index.js:1
+msgid "The search didn’t work. Try again in a moment, or type the coordinates."
+msgstr "La búsqueda no funcionó. Vuelve a intentarlo en un momento o escribe las coordenadas."
+
+#: build/consent-map/index.js:1
+msgid "Find from the address"
+msgstr "Buscar a partir de la dirección"
+
+#: build/consent-map/index.js:1
+msgid "Size"
+msgstr "Tamaño"
+
+#: build/consent-map/index.js:1
+msgid "Zoom"
+msgstr "Zoom"
+
+#: build/consent-map/index.js:1
+msgid "Height (px)"
+msgstr "Altura (px)"
+
+#: build/consent-map/index.js:2
+msgid "No map yet: add the coordinates in the sidebar. Until then visitors get a link to search the address."
+msgstr "Aún no hay mapa: agrega las coordenadas en la barra lateral. Mientras tanto, los visitantes ven un enlace para buscar la dirección."
+
+#: build/consent-map/index.js:2
+msgid "Map (loads on click)"
+msgstr "Mapa (se carga al hacer clic)"
+
+#: build/consent-map/index.js:2
+msgid "Write the address in the sidebar."
+msgstr "Escribe la dirección en la barra lateral."
+
+#: build/opening-hours/index.js:5
+msgid "Hours"
+msgstr "Horario"
+
+#. translators: %s: day of the week.
+#: build/opening-hours/index.js:6
+#, js-format
+msgid "%s, opens at"
+msgstr "%s, abre a las"
+
+#. translators: %s: day of the week.
+#: build/opening-hours/index.js:7
+#, js-format
+msgid "%s, closes at"
+msgstr "%s, cierra a las"
+
+#: build/opening-hours/index.js:7
+msgid "Remove these hours"
+msgstr "Quitar este horario"
+
+#: build/opening-hours/index.js:7
+msgid "Add more hours"
+msgstr "Agregar otro horario"
+
+#: build/opening-hours/index.js:7
+msgid "Add hours"
+msgstr "Agregar horario"
+
+#: build/opening-hours/index.js:7
+msgid "Copy Monday to Tuesday–Friday"
+msgstr "Copiar el lunes de martes a viernes"
+
+#: build/opening-hours/index.js:7
+msgid "Settings"
+msgstr "Ajustes"
+
+#: build/opening-hours/index.js:7
+msgid "Show whether it’s open now"
+msgstr "Mostrar si está abierto ahora"
+
+#: build/opening-hours/index.js:7
+msgid "Worked out in the visitor’s browser with the site’s time zone (Settings → General), so it stays right on cached pages."
+msgstr "Se calcula en el navegador del visitante con la zona horaria del sitio (Ajustes → Generales), así que sigue siendo correcto en páginas en caché."
+
+#: build/price-item/index.js:1
+msgid "Service, class or dish"
+msgstr "Servicio, clase o plato"
+
+#: build/price-item/index.js:1
+msgid "Price"
+msgstr "Precio"
+
+#: build/price-item/index.js:1
+msgid "Description (optional)"
+msgstr "Descripción (opcional)"
+
+#: build/whatsapp-button/index.js:1
+msgid "Phone number"
+msgstr "Número de teléfono"
+
+#: build/whatsapp-button/index.js:1
+msgid "With the country code, e.g. +34 600 000 000."
+msgstr "Con el código del país, por ejemplo +34 600 000 000."
+
+#: build/whatsapp-button/index.js:1
+msgid "This doesn’t look like a full number with the country code. The button stays hidden on the site until it does."
+msgstr "No parece un número completo con el código del país. El botón no aparece en la web hasta que lo sea."
+
+#: build/whatsapp-button/index.js:1
+msgid "First message"
+msgstr "Primer mensaje"
+
+#: build/whatsapp-button/index.js:1
+msgid "Already written in the chat. The visitor can change it before sending."
+msgstr "Aparece ya escrito en el chat. El visitante puede cambiarlo antes de enviarlo."
+
+#: build/whatsapp-button/index.js:1
+msgid "Try the link"
+msgstr "Probar el enlace"
+
+#: build/whatsapp-button/index.js:1
+msgid "Button text"
+msgstr "Texto del botón"
+
+#: build/whatsapp-button/index.js:1
+msgid "Add your WhatsApp number in the sidebar."
+msgstr "Agrega tu número de WhatsApp en la barra lateral."
+
+#: build/consent-map/block.json
+msgctxt "block title"
+msgid "Map (loads on click)"
+msgstr "Mapa (se carga al hacer clic)"
+
+#: build/consent-map/block.json
+msgctxt "block description"
+msgid "A Google Maps or OpenStreetMap map that loads only when the visitor asks for it, so nothing is sent to the map service before that. With the address and a directions link."
+msgstr "Un mapa de Google Maps u OpenStreetMap que solo se carga cuando el visitante lo pide, así que antes no se envía nada al servicio de mapas. Con la dirección y un enlace para llegar."
+
+#: build/consent-map/block.json
+msgctxt "block keyword"
+msgid "map"
+msgstr "mapa"
+
+#: build/consent-map/block.json
+msgctxt "block keyword"
+msgid "address"
+msgstr "dirección"
+
+#: build/consent-map/block.json
+msgctxt "block keyword"
+msgid "location"
+msgstr "ubicación"
+
+#: build/consent-map/block.json
+msgctxt "block keyword"
+msgid "directions"
+msgstr "cómo llegar"
+
+#: build/consent-map/block.json
+msgctxt "block keyword"
+msgid "google maps"
+msgstr ""
+
+#: build/consent-map/block.json
+msgctxt "block keyword"
+msgid "openstreetmap"
+msgstr ""
+
+#: build/opening-hours/block.json
+msgctxt "block title"
+msgid "Opening hours"
+msgstr "Horario"
+
+#: build/opening-hours/block.json
+msgctxt "block description"
+msgid "Your weekly hours, with today highlighted and an \"open now\" label that stays right on cached pages."
+msgstr "Tu horario semanal, con el día de hoy resaltado y un aviso de \"abierto ahora\" que sigue siendo correcto en páginas en caché."
+
+#: build/opening-hours/block.json
+msgctxt "block keyword"
+msgid "hours"
+msgstr "horas"
+
+#: build/opening-hours/block.json
+msgctxt "block keyword"
+msgid "timetable"
+msgstr "horario"
+
+#: build/opening-hours/block.json
+msgctxt "block keyword"
+msgid "schedule"
+msgstr "horarios"
+
+#: build/opening-hours/block.json
+msgctxt "block keyword"
+msgid "open"
+msgstr "abierto"
+
+#: build/price-item/block.json
+msgctxt "block title"
+msgid "Price list item"
+msgstr "Elemento de la lista de precios"
+
+#: build/price-item/block.json
+msgctxt "block description"
+msgid "One service, class or dish, with its price."
+msgstr "Un servicio, clase o plato, con su precio."
+
+#: build/price-list/block.json
+msgctxt "block title"
+msgid "Price list"
+msgstr "Lista de precios"
+
+#: build/price-list/block.json
+msgctxt "block description"
+msgid "Services, classes or dishes with their prices."
+msgstr "Servicios, clases o platos con sus precios."
+
+#: build/price-list/block.json
+msgctxt "block keyword"
+msgid "prices"
+msgstr "precios"
+
+#: build/price-list/block.json
+msgctxt "block keyword"
+msgid "rates"
+msgstr "tarifas"
+
+#: build/price-list/block.json
+msgctxt "block keyword"
+msgid "menu"
+msgstr "carta"
+
+#: build/price-list/block.json
+msgctxt "block keyword"
+msgid "services"
+msgstr "servicios"
+
+#: build/price-list/block.json
+msgctxt "block keyword"
+msgid "tariff"
+msgstr "tarifa"
+
+#: build/price-list/block.json
+msgctxt "block style label"
+msgid "Dotted line"
+msgstr "Línea de puntos"
+
+#: build/price-list/block.json
+msgctxt "block style label"
+msgid "Plain"
+msgstr "Sencillo"
+
+#: build/whatsapp-button/block.json
+msgctxt "block title"
+msgid "WhatsApp button"
+msgstr "Botón de WhatsApp"
+
+#: build/whatsapp-button/block.json
+msgctxt "block description"
+msgid "Opens a WhatsApp chat with your number, with a first message already written."
+msgstr "Abre un chat de WhatsApp con tu número, con un primer mensaje ya escrito."
+
+#: build/whatsapp-button/block.json
+msgctxt "block keyword"
+msgid "whatsapp"
+msgstr ""
+
+#: build/whatsapp-button/block.json
+msgctxt "block keyword"
+msgid "chat"
+msgstr "chat"
+
+#: build/whatsapp-button/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr "contacto"
+
+#: build/whatsapp-button/block.json
+msgctxt "block keyword"
+msgid "button"
+msgstr "botón"
+
+#: build/whatsapp-button/block.json
+msgctxt "block keyword"
+msgid "phone"
+msgstr "teléfono"
+
+#: build/whatsapp-button/block.json
+msgctxt "block style label"
+msgid "Theme button"
+msgstr "Botón del tema"
+
+#: build/whatsapp-button/block.json
+msgctxt "block style label"
+msgid "WhatsApp green"
+msgstr "Verde WhatsApp"

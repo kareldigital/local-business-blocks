@@ -60,6 +60,14 @@ function Edit( { attributes, setAttributes, isSelected } ) {
 // or posts saved with the old markup show "This block contains unexpected content".
 function save( { attributes } ) {
 	const { name, price, description } = attributes;
+	// An item left empty saves nothing, so the site never shows a dotted line on its own.
+	if (
+		RichText.isEmpty( name ) &&
+		RichText.isEmpty( price ) &&
+		RichText.isEmpty( description )
+	) {
+		return null;
+	}
 	return (
 		<li { ...useBlockProps.save() }>
 			<div className={ `${ BASE }__line` }>

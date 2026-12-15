@@ -1,9 +1,11 @@
 import { registerBlockType } from '@wordpress/blocks';
 import {
 	InnerBlocks,
+	store as blockEditorStore,
 	useBlockProps,
 	useInnerBlocksProps,
 } from '@wordpress/block-editor';
+import { useSelect } from '@wordpress/data';
 
 import metadata from './block.json';
 import './style.scss';
@@ -15,10 +17,21 @@ const TEMPLATE = [
 	[ 'kareldigital/price-item' ],
 ];
 
-function Edit() {
+function Edit( { clientId, isSelected } ) {
+	const itemSelected = useSelect(
+		( select ) =>
+			select( blockEditorStore ).hasSelectedInnerBlock( clientId, true ),
+		[ clientId ]
+	);
 	const innerBlocksProps = useInnerBlocksProps( useBlockProps(), {
 		template: TEMPLATE,
-		renderAppender: InnerBlocks.ButtonBlockAppender,
+		// The + adds a price item straight away, and only shows while editing the list.
+		defaultBlock: { name: 'kareldigital/price-item' },
+		directInsert: true,
+		renderAppender:
+			isSelected || itemSelected
+				? InnerBlocks.ButtonBlockAppender
+				: false,
 	} );
 	return <ul { ...innerBlocksProps } />;
 }

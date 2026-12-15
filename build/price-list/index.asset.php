@@ -2,7 +2,8 @@
 	'dependencies' => array(
 		'react-jsx-runtime',
 		'wp-block-editor',
-		'wp-blocks'
+		'wp-blocks',
+		'wp-data'
 	),
-	'version' => '6af09c4d274c2d521ce6'
+	'version' => 'beffdb5476a8826f0a37'
 );

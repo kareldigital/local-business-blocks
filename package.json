@@ -8,6 +8,7 @@
 	"homepage": "https://github.com/kareldigital/local-business-blocks",
 	"files": [
 		"build",
+		"languages",
 		"local-business-blocks.php",
 		"LICENSE.md"
 	],
@@ -19,7 +20,9 @@
 		"format": "wp-scripts format src",
 		"plugin-zip": "wp-scripts plugin-zip",
 		"pretest": "wp-scripts build --blocks-manifest",
-		"test": "wp-scripts test-unit-js"
+		"test": "wp-scripts test-unit-js",
+		"i18n:pot": "wp i18n make-pot . languages/local-business-blocks.pot --exclude=src,node_modules,test,playground,docs && wp i18n update-po languages/local-business-blocks.pot",
+		"i18n:compile": "wp i18n make-mo languages && wp i18n make-php languages && wp i18n make-json languages"
 	},
 	"devDependencies": {
 		"@wordpress/scripts": "^37.3.0",
@@ -31,6 +34,7 @@
 		"@wordpress/block-editor": "^20.2.0",
 		"@wordpress/blocks": "^17.3.0",
 		"@wordpress/components": "^45.1.0",
+		"@wordpress/data": "^11.3.0",
 		"@wordpress/date": "^6.3.0",
 		"@wordpress/element": "^10.3.0",
 		"@wordpress/i18n": "^7.3.0"
