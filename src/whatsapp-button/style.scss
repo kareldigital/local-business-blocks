@@ -1,0 +1,37 @@
+.wp-block-kareldigital-whatsapp-button {
+	display: flex;
+
+	&.is-content-justification-center {
+		justify-content: center;
+	}
+
+	&.is-content-justification-right {
+		justify-content: flex-end;
+	}
+
+	&__link {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5em;
+		text-decoration: none;
+	}
+
+	&__icon {
+		flex: none;
+		width: 1.25em;
+		height: 1.25em;
+		fill: currentcolor;
+	}
+
+	// WhatsApp's green needs dark text: white on it is under 2:1.
+	&.is-style-whatsapp &__link {
+		background-color: #25d366;
+		color: #0a1f12;
+
+		&:hover,
+		&:focus {
+			background-color: #1fb855;
+			color: #0a1f12;
+		}
+	}
+}

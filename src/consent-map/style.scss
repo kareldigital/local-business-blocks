@@ -1,0 +1,58 @@
+.wp-block-kareldigital-consent-map {
+	--lbb-map-line: color-mix(in srgb, currentcolor 10%, transparent);
+
+	&__placeholder,
+	&__frame {
+		display: block;
+		width: 100%;
+		height: var(--lbb-map-height, 360px);
+		border: 1px solid color-mix(in srgb, currentcolor 20%, transparent);
+		border-radius: 4px;
+	}
+
+	// A plain street grid drawn in CSS: no image or tile from the map service.
+	&__placeholder {
+		box-sizing: border-box;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 0.75em;
+		padding: 1.5em;
+		text-align: center;
+		background-color: color-mix(in srgb, currentcolor 4%, transparent);
+		background-image:
+			linear-gradient(var(--lbb-map-line) 2px, transparent 2px),
+			linear-gradient(90deg, var(--lbb-map-line) 2px, transparent 2px),
+			linear-gradient(45deg, transparent 49%, var(--lbb-map-line) 49%, var(--lbb-map-line) 51%, transparent 51%);
+		background-size: 64px 64px, 64px 64px, 128px 128px;
+	}
+
+	&__pin {
+		width: 2.5em;
+		height: 2.5em;
+		fill: currentcolor;
+	}
+
+	&__load {
+		cursor: pointer;
+	}
+
+	&__note {
+		max-width: 32em;
+		margin: 0;
+		font-size: 0.85em;
+	}
+
+	&__footer {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		gap: 0.5em 1.5em;
+		margin: 0.75em 0 0;
+	}
+
+	&__address {
+		white-space: pre-line;
+	}
+}

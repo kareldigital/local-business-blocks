@@ -1,0 +1,109 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "kareldigital/opening-hours",
+  "version": "1.0.0",
+  "title": "Opening hours",
+  "category": "local-business",
+  "icon": "clock",
+  "description": "Your weekly hours, with today highlighted and an \"open now\" label that stays right on cached pages.",
+  "keywords": [
+    "hours",
+    "timetable",
+    "schedule",
+    "open"
+  ],
+  "textdomain": "local-business-blocks",
+  "attributes": {
+    "days": {
+      "type": "array",
+      "default": [
+        [
+          {
+            "open": "09:00",
+            "close": "14:00"
+          },
+          {
+            "open": "17:00",
+            "close": "20:00"
+          }
+        ],
+        [
+          {
+            "open": "09:00",
+            "close": "14:00"
+          },
+          {
+            "open": "17:00",
+            "close": "20:00"
+          }
+        ],
+        [
+          {
+            "open": "09:00",
+            "close": "14:00"
+          },
+          {
+            "open": "17:00",
+            "close": "20:00"
+          }
+        ],
+        [
+          {
+            "open": "09:00",
+            "close": "14:00"
+          },
+          {
+            "open": "17:00",
+            "close": "20:00"
+          }
+        ],
+        [
+          {
+            "open": "09:00",
+            "close": "14:00"
+          },
+          {
+            "open": "17:00",
+            "close": "20:00"
+          }
+        ],
+        [
+          {
+            "open": "10:00",
+            "close": "14:00"
+          }
+        ],
+        []
+      ]
+    },
+    "showStatus": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "example": {},
+  "supports": {
+    "html": false,
+    "align": [
+      "wide"
+    ],
+    "color": {
+      "text": true,
+      "background": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

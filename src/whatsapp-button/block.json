@@ -1,0 +1,51 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kareldigital/whatsapp-button",
+	"version": "1.0.0",
+	"title": "WhatsApp button",
+	"category": "local-business",
+	"icon": "format-chat",
+	"description": "Opens a WhatsApp chat with your number, with a first message already written.",
+	"keywords": [ "whatsapp", "chat", "contact", "button", "phone" ],
+	"textdomain": "local-business-blocks",
+	"attributes": {
+		"phone": {
+			"type": "string",
+			"default": ""
+		},
+		"message": {
+			"type": "string",
+			"default": ""
+		},
+		"label": {
+			"type": "string",
+			"default": "",
+			"role": "content"
+		},
+		"justify": {
+			"type": "string",
+			"enum": [ "left", "center", "right" ],
+			"default": "left"
+		}
+	},
+	"example": {
+		"attributes": {
+			"phone": "34600000000"
+		}
+	},
+	"styles": [
+		{ "name": "default", "label": "Theme button", "isDefault": true },
+		{ "name": "whatsapp", "label": "WhatsApp green" }
+	],
+	"supports": {
+		"html": false,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

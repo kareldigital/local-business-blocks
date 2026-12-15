@@ -1,0 +1,51 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kareldigital/price-list",
+	"version": "1.0.0",
+	"title": "Price list",
+	"category": "local-business",
+	"icon": "money-alt",
+	"description": "Services, classes or dishes with their prices.",
+	"keywords": [ "prices", "rates", "menu", "services", "tariff" ],
+	"textdomain": "local-business-blocks",
+	"allowedBlocks": [ "kareldigital/price-item" ],
+	"example": {
+		"innerBlocks": [
+			{
+				"name": "kareldigital/price-item",
+				"attributes": {
+					"name": "Physiotherapy session",
+					"price": "45 €",
+					"description": "50 minutes, one to one."
+				}
+			},
+			{
+				"name": "kareldigital/price-item",
+				"attributes": { "name": "Pack of 5 sessions", "price": "200 €" }
+			}
+		]
+	},
+	"styles": [
+		{ "name": "dotted", "label": "Dotted line", "isDefault": true },
+		{ "name": "plain", "label": "Plain" }
+	],
+	"supports": {
+		"html": false,
+		"align": [ "wide" ],
+		"color": {
+			"text": true,
+			"background": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css"
+}

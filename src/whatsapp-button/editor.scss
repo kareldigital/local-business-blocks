@@ -1,0 +1,9 @@
+// The "add your number" notice goes on its own line under the button.
+.wp-block-kareldigital-whatsapp-button {
+	flex-wrap: wrap;
+
+	.components-notice {
+		flex-basis: 100%;
+		margin: 8px 0 0;
+	}
+}

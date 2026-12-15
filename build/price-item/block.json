@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "kareldigital/price-item",
+  "version": "1.0.0",
+  "title": "Price list item",
+  "category": "local-business",
+  "parent": [
+    "kareldigital/price-list"
+  ],
+  "icon": "tag",
+  "description": "One service, class or dish, with its price.",
+  "textdomain": "local-business-blocks",
+  "attributes": {
+    "name": {
+      "type": "rich-text",
+      "source": "rich-text",
+      "selector": ".wp-block-kareldigital-price-item__name",
+      "role": "content"
+    },
+    "price": {
+      "type": "rich-text",
+      "source": "rich-text",
+      "selector": ".wp-block-kareldigital-price-item__price",
+      "role": "content"
+    },
+    "description": {
+      "type": "rich-text",
+      "source": "rich-text",
+      "selector": ".wp-block-kareldigital-price-item__description",
+      "role": "content"
+    }
+  },
+  "supports": {
+    "html": false,
+    "reusable": false
+  },
+  "editorScript": "file:./index.js"
+}

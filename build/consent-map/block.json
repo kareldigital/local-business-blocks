@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "kareldigital/consent-map",
+  "version": "1.0.0",
+  "title": "Map (loads on click)",
+  "category": "local-business",
+  "icon": "location-alt",
+  "description": "A Google Maps or OpenStreetMap map that loads only when the visitor asks for it, so nothing is sent to the map service before that. With the address and a directions link.",
+  "keywords": [
+    "map",
+    "address",
+    "location",
+    "directions",
+    "google maps",
+    "openstreetmap"
+  ],
+  "textdomain": "local-business-blocks",
+  "attributes": {
+    "address": {
+      "type": "string",
+      "default": ""
+    },
+    "provider": {
+      "type": "string",
+      "enum": [
+        "google",
+        "osm"
+      ],
+      "default": "google"
+    },
+    "latitude": {
+      "type": "number"
+    },
+    "longitude": {
+      "type": "number"
+    },
+    "zoom": {
+      "type": "number",
+      "default": 16
+    },
+    "height": {
+      "type": "number",
+      "default": 360
+    }
+  },
+  "example": {
+    "attributes": {
+      "address": "Plaça de Catalunya, 08002 Barcelona"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "margin": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

@@ -1,0 +1,38 @@
+{
+	"name": "local-business-blocks",
+	"version": "1.0.0",
+	"description": "Gutenberg blocks for shops, clinics, cafés and academies.",
+	"author": "Karel Dammert <karel@kareldigital.com>",
+	"license": "GPL-2.0-or-later",
+	"private": true,
+	"homepage": "https://github.com/kareldigital/local-business-blocks",
+	"files": [
+		"build",
+		"local-business-blocks.php",
+		"LICENSE.md"
+	],
+	"scripts": {
+		"build": "wp-scripts build --blocks-manifest",
+		"start": "wp-scripts start --blocks-manifest",
+		"lint:js": "wp-scripts lint-js src",
+		"lint:css": "wp-scripts lint-style \"src/**/*.scss\"",
+		"format": "wp-scripts format src",
+		"plugin-zip": "wp-scripts plugin-zip",
+		"pretest": "wp-scripts build --blocks-manifest",
+		"test": "wp-scripts test-unit-js"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^37.3.0",
+		"jsdom": "^29.1.1",
+		"vite": "^8.4.4",
+		"vitest": "^5.1.2"
+	},
+	"dependencies": {
+		"@wordpress/block-editor": "^20.2.0",
+		"@wordpress/blocks": "^17.3.0",
+		"@wordpress/components": "^45.1.0",
+		"@wordpress/date": "^6.3.0",
+		"@wordpress/element": "^10.3.0",
+		"@wordpress/i18n": "^7.3.0"
+	}
+}

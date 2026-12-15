@@ -1,0 +1,51 @@
+.wp-block-kareldigital-price-list {
+	padding-inline-start: 0;
+	list-style: none;
+}
+
+.wp-block-kareldigital-price-item {
+	margin: 0;
+	padding: 0.6em 0;
+
+	&__line {
+		display: flex;
+		align-items: baseline;
+		gap: 0.5em;
+	}
+
+	&__name {
+		font-weight: 600;
+	}
+
+	// The dotted line between the name and the price, like a printed menu.
+	&__leader {
+		position: relative;
+		top: -0.3em;
+		flex: 1 1 1.5em;
+		border-bottom: 2px dotted color-mix(in srgb, currentcolor 45%, transparent);
+	}
+
+	&__price {
+		flex: none;
+		font-weight: 600;
+		font-variant-numeric: tabular-nums;
+		white-space: nowrap;
+	}
+
+	&__description {
+		margin: 0.25em 0 0;
+		font-size: 0.9em;
+	}
+}
+
+// "Plain" style: no dotted line, a thin rule between items instead.
+.wp-block-kareldigital-price-list.is-style-plain {
+
+	.wp-block-kareldigital-price-item__leader {
+		visibility: hidden;
+	}
+
+	.wp-block-kareldigital-price-item + .wp-block-kareldigital-price-item {
+		border-top: 1px solid color-mix(in srgb, currentcolor 18%, transparent);
+	}
+}

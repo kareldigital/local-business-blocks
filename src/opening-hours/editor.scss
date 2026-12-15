@@ -1,0 +1,31 @@
+// Sidebar controls for the hours.
+.lbb-hours-editor__day {
+	margin: 0 0 1em;
+	padding: 0 0 1em;
+	border: 0;
+	border-bottom: 1px solid #e0e0e0;
+
+	legend {
+		margin-bottom: 0.5em;
+		font-weight: 600;
+	}
+}
+
+.lbb-hours-editor__range {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	margin-bottom: 6px;
+
+	input[type="time"] {
+		flex: 1;
+		min-width: 0;
+		padding: 4px 6px;
+	}
+}
+
+.lbb-hours-editor__closed {
+	display: block;
+	margin-bottom: 4px;
+	color: #757575;
+}

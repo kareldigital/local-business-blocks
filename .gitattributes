@@ -1,0 +1,4 @@
+# LF everywhere, whatever core.autocrlf says on the machine that commits.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
